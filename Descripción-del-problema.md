@@ -1,0 +1,2 @@
+## CookTime!
+Corresponde a hacer una aplicación similar a Instagram, pero que en su lugar permita subir recetas, además de crear empresas que corresponderían a Restaurantes y otras instituciones relacionadas con la comida. Para ello es necesario un Servidor/Rest Api desarrollado en Java que guarde la información. Además, la aplicación se desarrolla en Flutter (Dart), la cual debe presentar la información del servidor de forma elegante, permitiendo a su vez la creación de nuevas recetas, empresas, registrar un nuevo usuario y la búsqueda de esta información. 
